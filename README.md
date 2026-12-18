@@ -1,100 +1,126 @@
+
 <div align="center">
 
-# 🎮 Free Fire OB56 Player Information REST API
+# 🎮 OrViT Free Fire Info API
 
-[![Free Fire OB56](https://img.shields.io/badge/Free_Fire-OB56_API-FF6600?style=for-the-badge&logo=garena&logoColor=white)](https://t.me/TribhujBhai)
-[![Python Version](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![Vercel Serverless](https://img.shields.io/badge/Vercel-Deployed-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com)
+[![Free Fire OB56](https://img.shields.io/badge/Free_Fire-OB56_API-FF6600?style=for-the-badge&logo=garena&logoColor=white)](https://github.com/orvitbd/FF-INFO-API-SRC)
+[![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![Vercel](https://img.shields.io/badge/Vercel-Serverless-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com)
 [![License](https://img.shields.io/badge/License-MIT-4CAF50?style=for-the-badge)](LICENSE)
-[![Telegram Support](https://img.shields.io/badge/Telegram-@TribhujBhai-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/TribhujBhai)
+[![100% Free](https://img.shields.io/badge/API-100%25_FREE-00C853?style=for-the-badge)](https://github.com/orvitbd/FF-INFO-API-SRC)
 
-*High-performance, ultra-fast, Vercel serverless-ready RESTful API to lookup complete Garena Free Fire player profiles, identity, rank scores, guild info, equipment, and match statistics for OB56.*
+**Powering Free Fire Player Information — 100% Free, Powered by OrViT.**
 
-[Features](#-key-features) • [Endpoints](#-api-endpoints) • [Code Examples](#-integration-examples) • [JSON Schema](#-response-schema) • [Deployment](#-vercel-deployment) • [Developer](#-developer--support)
+A high-performance, Vercel serverless-ready RESTful API to retrieve Free Fire OB56 player information, identity, rank scores, guild details, equipment, and battle statistics.
+
+**সম্পূর্ণ ফ্রিতে Free Fire Player Information সংগ্রহ করার জন্য তৈরি একটি REST API।**
+
+[Features](#-key-features) • [Endpoints](#-api-endpoints) • [Examples](#-integration-examples) • [Response](#-response-schema) • [Deployment](#-vercel-deployment) • [Developer](#-developer)
 
 </div>
 
 ---
 
 ## 📌 Keywords & Metadata
-`free-fire-api` `ff-player-info` `freefire-uid-lookup` `garena-freefire-ob56` `ff-stats-api` `free-fire-guild-lookup` `free-fire-account-inspector` `vercel-python-api` `flask-freefire` `riad-vai`
+
+`orvit` `orvit-api` `free-fire-api` `ff-player-info` `freefire-uid-lookup` `garena-freefire-ob56` `ff-stats-api` `free-fire-guild-lookup` `vercel-python-api` `flask-freefire`
 
 ---
 
-## ✨ Key Features
+## ✨ Key Features | প্রধান বৈশিষ্ট্য
 
-- ⚡ **Real-Time OB56 Protocol Support**: Connects directly to Garena Free Fire OB56 backend servers using binary Protobuf framing.
-- 🆔 **Full Identity & Profile Breakdown**: Retrieves UID, In-Game Name, Server Region, Level, EXP, Likes Count, Bio/Signature, Account Age, and Last Online Timestamp.
-- 🏆 **Ranked Details**: Battle Royale (BR) & Clash Squad (CS) points, formatted points, and Max Rank achieved.
-- 🏠 **Guild & Clan Stats**: Guild ID, Guild Name, Level, Member Capacity, Leader Name, and Leader Level.
-- 🎽 **Equipped Items & Skills**: Avatar ID, Banner ID, Active/Passive Character Skills, Equipped Outfit, Weapon Skins, and Item IDs.
-- 📊 **Complete Battle Statistics**: Detailed Solo, Duo, and Squad stats including Matches Played, Wins, Kills, Headshots, Damage, Survival Time, K/D Ratio, and Win Rate %.
-- 🚀 **Serverless & Ultra-Fast**: Pre-configured for Vercel deployment with connection pooling for sub-second responses.
+- ⚡ **OB56 Protocol Support:** Connects to Free Fire OB56 backend using binary Protobuf framing.
+- 🆔 **Player Identity:** UID, In-Game Name, Server Region, Level, EXP, Likes, Bio, Account Age and Last Online.
+- 🏆 **Rank Information:** Battle Royale (BR) and Clash Squad (CS) points and maximum rank.
+- 🏠 **Guild Information:** Guild ID, Name, Level, Members, Leader Name and Leader Level.
+- 🎽 **Equipment Details:** Avatar, Banner, Character, Outfit, Weapon Skin and Equipped Item IDs.
+- 📊 **Battle Statistics:** Solo, Duo and Squad matches, wins, kills, headshots, damage, survival time, K/D and win rate.
+- 🚀 **Serverless Hosting:** Vercel deployment support.
+- 🆓 **100% Free:** No paid plans or premium subscriptions.
 
 ---
 
 ## 📁 Repository Structure
 
-```
-ff-player-info-api-vercel/
-├── app.py           # Flask REST API Server & Route Handlers
-├── iad_proto.py     # Protobuf Binary Parser, Crypto Engine & Lookup Service
-├── requirements.txt # Dependencies (Flask, Flask-CORS, HTTPX, PyCryptodome)
-├── vercel.json      # Vercel Serverless Function Configuration
-└── README.md        # Comprehensive SEO API Documentation
+```text
+FF-INFO-API-SRC/
+├── app.py
+├── iad_proto.py
+├── requirements.txt
+├── vercel.json
+├── README.md
+└── LICENSE
 ```
 
 ---
 
 ## 🚀 Local Installation & Setup
 
-### Prerequisites
-- Python 3.9 or higher
-- `pip` package manager
+### Requirements
+
+- Python 3.9+
+- pip package manager
+- Internet connection
+
+### Installation
 
 ```bash
-# 1. Clone the repository
-git clone https://github.com/memevaiya2O/ff-player-info-api-vercel.git
-cd ff-player-info-api-vercel
+git clone https://github.com/orvitbd/FF-INFO-API-SRC.git
 
-# 2. Install dependencies
+cd FF-INFO-API-SRC
+
 pip install -r requirements.txt
 
-# 3. Start the API server
 python3 app.py
 ```
-The server will start locally at `http://localhost:5003`.
+
+The API server will run locally at:
+
+```text
+http://localhost:5003
+```
 
 ---
 
 ## ⚡ API Endpoints
 
 ### 1. Health Check
+
 ```http
 GET /
 ```
-**Sample Response:**
+
+**Sample Response**
+
 ```json
 {
-  "service": "Free Fire OB56 Player Info API (Vercel Ready)",
-  "developer": "riad vai",
-  "telegram": "https://t.me/TribhujBhai",
+  "service": "OrViT Free Fire OB56 Player Info API",
+  "developer": "OrViT",
   "status": "online",
   "endpoint": "/info?uid={ff_uid}"
 }
 ```
 
----
+### 2. Player Information
 
-### 2. Player Lookup Endpoint
 ```http
 GET /info?uid={ff_uid}
 ```
-*Alternative via HTTP POST:*
+
+**Example**
+
+```http
+GET /info?uid=1704140050
+```
+
+### POST Request
+
 ```http
 POST /info
 Content-Type: application/json
+```
 
+```json
 {
   "uid": "1704140050"
 }
@@ -105,15 +131,18 @@ Content-Type: application/json
 ## 💻 Integration Examples
 
 ### cURL
+
 ```bash
-curl -X GET "https://ff-player-info-api-ob56.vercel.app/info?uid=1704140050"
+curl -X GET "https://YOUR-VERCEL-DOMAIN.vercel.app/info?uid=1704140050"
 ```
 
 ### Python
+
 ```python
 import requests
 
-url = "https://ff-player-info-api-ob56.vercel.app/info?uid=1704140050"
+url = "https://YOUR-VERCEL-DOMAIN.vercel.app/info?uid=1704140050"
+
 response = requests.get(url)
 data = response.json()
 
@@ -123,25 +152,36 @@ print(f"Likes: {data['profile']['likes_formatted']}")
 ```
 
 ### JavaScript / Node.js
+
 ```javascript
 const axios = require('axios');
 
 async function getPlayerInfo(uid) {
-  const res = await axios.get(`https://ff-player-info-api-ob56.vercel.app/info?uid=${uid}`);
-  console.log(res.data);
+    const res = await axios.get(
+        `https://YOUR-VERCEL-DOMAIN.vercel.app/info?uid=${uid}`
+    );
+
+    console.log(res.data);
 }
 
 getPlayerInfo('1704140050');
 ```
 
 ### PHP
+
 ```php
 <?php
+
 $uid = "1704140050";
-$json = file_get_contents("https://ff-player-info-api-ob56.vercel.app/info?uid=" . $uid);
+
+$url = "https://YOUR-VERCEL-DOMAIN.vercel.app/info?uid=" . urlencode($uid);
+
+$json = file_get_contents($url);
+
 $data = json_decode($json, true);
 
 echo "Player: " . $data['identity']['name'];
+
 ?>
 ```
 
@@ -150,18 +190,20 @@ echo "Player: " . $data['identity']['name'];
 ## 📋 Response Schema
 
 | Object | Field | Type | Description |
-| :--- | :--- | :--- | :--- |
-| `identity` | `uid` | String | Player Unique Identifier |
-| `identity` | `name` | String | In-Game Name / Nickname |
-| `identity` | `region` | String | Server Region (e.g., `BD`, `IND`, `ME`) |
-| `profile` | `level` | Integer | Account Level |
-| `profile` | `likes` | Integer | Profile Likes Count |
-| `profile` | `account_age` | String | Calculated Account Age (Years & Months) |
-| `rank_info` | `br_points` | Integer | Battle Royale Ranked Points |
-| `rank_info` | `cs_points` | Integer | Clash Squad Ranked Points |
-| `guild` | `guild_name` | String | Guild Name |
-| `guild` | `members_formatted` | String | Current Members / Max Capacity |
-| `battle_statistics` | `solo`/`duo`/`squad` | Object | Kills, Wins, K/D Ratio, Win Rate % |
+|---|---|---|---|
+| identity | uid | String | Player UID |
+| identity | name | String | In-Game Name |
+| identity | region | String | Server Region |
+| profile | level | Integer | Account Level |
+| profile | likes | Integer | Total Likes |
+| profile | account_age | String | Account Age |
+| rank_info | br_points | Integer | BR Points |
+| rank_info | cs_points | Integer | CS Points |
+| guild | guild_name | String | Guild Name |
+| guild | guild_level | Integer | Guild Level |
+| battle_statistics | solo | Object | Solo Statistics |
+| battle_statistics | duo | Object | Duo Statistics |
+| battle_statistics | squad | Object | Squad Statistics |
 
 ---
 
@@ -170,7 +212,7 @@ echo "Player: " . $data['identity']['name'];
 ```json
 {
   "status": "success",
-  "developer": "riad vai",
+  "developer": "OrViT",
   "identity": {
     "uid": "1704140050",
     "name": "^_^Masud^_^",
@@ -288,19 +330,82 @@ echo "Player: " . $data['identity']['name'];
 
 ## 🌐 Vercel Deployment
 
-This project includes a production-ready `vercel.json` for one-click deployment to Vercel Serverless Functions.
+This project is configured for Vercel serverless deployment.
 
-```bash
-npm i -g vercel
-vercel --prod
+### Step 1: Upload to GitHub
+
+Push your project files to:
+
+https://github.com/orvitbd/FF-INFO-API-SRC
+
+### Step 2: Deploy with Vercel
+
+1. Open https://vercel.com
+2. Import your GitHub repository.
+3. Configure the project if required.
+4. Deploy.
+
+### Step 3: Test Your API
+
+```text
+https://YOUR-VERCEL-DOMAIN.vercel.app/
+```
+
+Player information:
+
+```text
+https://YOUR-VERCEL-DOMAIN.vercel.app/info?uid=1704140050
 ```
 
 ---
 
-## 👨‍💻 Developer & Support
+## 🎥 YouTube Tutorial
 
-- **Developer**: [riad vai](https://t.me/TribhujBhai)
-- **Telegram Channel / Support**: [https://t.me/TribhujBhai](https://t.me/TribhujBhai)
-- **Project Repository**: [ff-player-info-api-vercel](https://github.com/memevaiya2O/ff-player-info-api-vercel)
+YouTube tutorial coming soon.
 
-*Disclaimer: This project is built for educational and research purposes only.*
+---
+
+## 👨‍💻 Developer
+
+<div align="center">
+
+# OrViT
+
+**Powering Free Fire Player Information — 100% Free.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-orvitbd-181717?style=for-the-badge&logo=github)](https://github.com/orvitbd)
+[![Telegram](https://img.shields.io/badge/Telegram-Join_Channel-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/O0o0o0_0O0o0)
+
+**GitHub:** [@orvitbd](https://github.com/orvitbd)
+
+**Telegram:** [OrViT Channel](https://t.me/O0o0o0_0O0o0)
+
+</div>
+
+---
+
+## ⚖️ Disclaimer
+
+This project is intended for educational and research purposes only.
+
+Free Fire and Garena are trademarks of their respective owners. This project is not affiliated with, endorsed by, or officially connected to Garena.
+
+Use this API responsibly and respect the applicable platform terms and policies.
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
+
+---
+
+<div align="center">
+
+**🔥 ORVIT — 100% FREE API 🔥**
+
+*Made with ❤️ by OrViT*
+
+</div>
